@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium residential plots and property opportunities across YEIDA and Greater Noida.">
+  <title>NexaLand Realty — YEIDA & Greater Noida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#101722;--muted:#667085;--paper:#f7f8f5;--white:#fff;--accent:#c89b52;--dark:#0d1720;--line:#e7e9e4;--radius:22px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{text-decoration:none;color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 22px}
+    header{position:fixed;z-index:20;top:0;left:0;right:0;background:rgba(13,23,32,.82);backdrop-filter:blur(16px);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:Manrope;font-weight:800;letter-spacing:.8px;font-size:20px}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:28px;font-size:14px;color:#dce2e7}.navlinks a:hover{color:#fff}.navcta{padding:11px 16px;border:1px solid rgba(255,255,255,.25);border-radius:999px}
+    .hero{min-height:720px;background:linear-gradient(115deg,rgba(6,14,22,.94),rgba(9,28,37,.62)),radial-gradient(circle at 80% 25%,#41656b,transparent 34%),linear-gradient(135deg,#172a30,#0c171f);color:#fff;display:flex;align-items:center;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:600px;height:600px;border:1px solid rgba(200,155,82,.22);border-radius:50%;right:-160px;bottom:-250px}
+    .hero-content{max-width:790px;padding-top:80px}.eyebrow{color:#e4bd7c;text-transform:uppercase;letter-spacing:2.4px;font-size:12px;font-weight:700}
+    h1{font-family:Manrope;font-size:clamp(45px,7vw,78px);line-height:.98;letter-spacing:-3px;margin:18px 0}.hero p{max-width:650px;color:#d5dde1;font-size:18px;line-height:1.7}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:999px;font-weight:700;border:1px solid transparent;cursor:pointer}
+    .btn.primary{background:var(--accent);color:#101722}.btn.ghost{border-color:rgba(255,255,255,.28);color:#fff}.stats{display:flex;gap:34px;margin-top:44px}.stat strong{display:block;font:800 25px Manrope}.stat small{color:#aeb9bf}
+    section{padding:90px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:32px}.section-head h2{font:800 38px Manrope;letter-spacing:-1.5px;margin:7px 0}.section-head p{color:var(--muted);max-width:560px;line-height:1.65}
+    .locations{display:grid;grid-template-columns:1fr 1fr;gap:18px}.location{min-height:300px;border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;justify-content:end;color:#fff;overflow:hidden;position:relative;background:linear-gradient(135deg,#213b43,#15252d)}
+    .location.y{background:linear-gradient(135deg,#315c58,#122c31)}.location:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.16),transparent 30%)}.location>*{position:relative}
+    .tag{font-size:11px;text-transform:uppercase;letter-spacing:1.8px;color:#dcb979;font-weight:700}.location h3{font:800 32px Manrope;margin:8px 0}.location p{color:#d7e0e0;max-width:420px}
+    .property-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 8px 28px rgba(15,23,42,.05)}
+    .photo{height:205px;background:linear-gradient(135deg,#dbe3df,#9db2ae);position:relative}.photo:after{content:"";position:absolute;inset:20% 8% 0;background:linear-gradient(145deg,transparent 48%,rgba(255,255,255,.5) 49%,transparent 51%),linear-gradient(160deg,#55766d,#243b40);clip-path:polygon(0 80%,35% 20%,60% 55%,100% 0,100% 100%,0 100%);opacity:.85}
+    .badge{position:absolute;z-index:2;left:14px;top:14px;background:#fff;padding:7px 10px;border-radius:999px;font-size:11px;font-weight:700}.card-body{padding:21px}.card h3{font:700 20px Manrope;margin:0 0 7px}.meta{color:var(--muted);font-size:13px}.price{font:800 21px Manrope;margin:18px 0}.card-actions{display:flex;gap:8px}.mini{flex:1;border:1px solid var(--line);padding:10px;border-radius:12px;text-align:center;font-size:13px;font-weight:700}.mini.gold{background:#111d25;color:#fff;border-color:#111d25}
+    .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}.filter{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 14px;cursor:pointer;font-weight:600;color:#4b5563}.filter.active{background:#101b23;color:#fff;border-color:#101b23}
+    .why{background:#101b23;color:#fff}.why .section-head p{color:#b7c0c5}.whygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.whybox{padding:24px;border:1px solid rgba(255,255,255,.12);border-radius:18px}.whybox b{display:block;font:700 18px Manrope;margin-bottom:10px}.whybox span{color:#adb8be;font-size:14px;line-height:1.6}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}.num{color:var(--accent);font:800 28px Manrope}.step h3{font:700 18px Manrope}.step p{color:var(--muted);font-size:14px;line-height:1.6}
+    .lead{background:linear-gradient(135deg,#d9c08e,#f2e5c9);border-radius:28px;padding:45px;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.lead h2{font:800 42px Manrope;letter-spacing:-1.8px;margin:8px 0}.lead p{line-height:1.65;color:#4c4a43}.form{background:#fff;padding:22px;border-radius:20px}.form input,.form select{width:100%;padding:13px 14px;margin-bottom:10px;border:1px solid #dfe2dc;border-radius:11px;font:inherit}.form button{width:100%}
+    footer{background:#09131a;color:#c6d0d5;padding:45px 0}.foot{display:flex;justify-content:space-between;gap:30px}.foot small{color:#7f8b91}
+    .modal{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:50;display:none;align-items:center;justify-content:center;padding:20px}.modal.show{display:flex}.modalbox{background:#fff;border-radius:22px;max-width:520px;width:100%;padding:28px;position:relative}.close{position:absolute;right:17px;top:12px;font-size:28px;cursor:pointer}.modalbox h2{font:800 27px Manrope;margin-top:0}.detail{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0}.detail div{background:#f5f6f3;padding:12px;border-radius:12px}.detail b{display:block;font-size:12px;color:#707872;margin-bottom:3px}
+    @media(max-width:850px){.navlinks{display:none}.property-grid{grid-template-columns:1fr 1fr}.whygrid,.process{grid-template-columns:1fr 1fr}.lead{grid-template-columns:1fr}.hero{min-height:680px}}
+    @media(max-width:600px){section{padding:65px 0}.locations,.property-grid,.whygrid,.process{grid-template-columns:1fr}.stats{gap:18px;flex-wrap:wrap}.stat strong{font-size:21px}.lead{padding:28px}.lead h2{font-size:32px}.hero p{font-size:16px}.hero-content{padding-top:80px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#">NEXA<span>LAND</span> REALTY</a>
+  <div class="navlinks"><a href="#properties">Properties</a><a href="#locations">Locations</a><a href="#why">Why Us</a><a href="#contact">Contact</a></div>
+  <a class="navcta" href="https://wa.me/918006115730?text=Hi%2C%20I%27m%20looking%20for%20a%20property%20in%20YEIDA%20or%20Greater%20Noida" target="_blank">WhatsApp</a>
+</nav></div></header>
+
+<main>
+<section class="hero"><div class="wrap"><div class="hero-content">
+  <div class="eyebrow">YEIDA • GREATER NOIDA • PREMIUM PROPERTY</div>
+  <h1>Find the right plot. In the right location.</h1>
+  <p>A modern property discovery platform for buyers looking across YEIDA and Greater Noida — with curated listings, clear information and fast site-visit assistance.</p>
+  <div class="actions"><a class="btn primary" href="#properties">Explore Properties ↓</a><a class="btn ghost" href="#contact">Book a Site Visit</a></div>
+  <div class="stats"><div class="stat"><strong>YEIDA</strong><small>Growth corridor</small></div><div class="stat"><strong>GREATER NOIDA</strong><small>Established market</small></div><div class="stat"><strong>1:1</strong><small>Property assistance</small></div></div>
+</div></div></section>
+
+<section id="locations"><div class="wrap"><div class="section-head"><div><div class="eyebrow" style="color:#9a773d">Explore locations</div><h2>Two markets. One simple search.</h2></div><p>Start with the market you care about. Then narrow down by sector, plot size, budget and property type.</p></div>
+<div class="locations"><a class="location y" href="#properties" onclick="setMarket('YEIDA')"><span class="tag">Investment corridor</span><h3>YEIDA</h3><p>Explore opportunities around key sectors, the Yamuna Expressway corridor and the wider airport-led growth zone.</p><span>View YEIDA →</span></a>
+<a class="location" href="#properties" onclick="setMarket('Greater Noida')"><span class="tag">Established market</span><h3>Greater Noida</h3><p>Browse residential and investment properties across established and emerging locations.</p><span>View Greater Noida →</span></a></div></div></section>
+
+<section id="properties"><div class="wrap"><div class="section-head"><div><div class="eyebrow" style="color:#9a773d">Curated inventory</div><h2>Featured properties</h2></div><p>Demo inventory is included so you can see how the real site will work. Replace these with live listings from your team.</p></div>
+<div class="filters"><button class="filter active" onclick="setMarket('All')">All</button><button class="filter" onclick="setMarket('YEIDA')">YEIDA</button><button class="filter" onclick="setMarket('Greater Noida')">Greater Noida</button></div>
+<div class="property-grid" id="propertyGrid"></div></div></section>
+
+<section class="why" id="why"><div class="wrap"><div class="section-head"><div><div class="eyebrow">The experience</div><h2>Property buying, without the noise.</h2></div><p>Designed around what a serious buyer needs: relevant inventory, clear facts and a direct path to a site visit.</p></div>
+<div class="whygrid"><div class="whybox"><b>Curated Inventory</b><span>Focus on useful listings instead of an endless property catalogue.</span></div><div class="whybox"><b>Clear Information</b><span>Show size, sector, facing, price and status in one glance.</span></div><div class="whybox"><b>Local Assistance</b><span>Make it easy to ask questions and compare suitable options.</span></div><div class="whybox"><b>Site Visit First</b><span>Move qualified enquiries quickly from screen to location.</span></div></div></div></section>
+
+<section><div class="wrap"><div class="section-head"><div><div class="eyebrow" style="color:#9a773d">Simple process</div><h2>From enquiry to site visit.</h2></div></div>
+<div class="process"><div class="step"><div class="num">01</div><h3>Tell us your need</h3><p>Location, size and approximate budget.</p></div><div class="step"><div class="num">02</div><h3>Get matched</h3><p>Receive relevant property options from the inventory.</p></div><div class="step"><div class="num">03</div><h3>Compare</h3><p>Discuss location, documentation and commercial terms.</p></div><div class="step"><div class="num">04</div><h3>Visit</h3><p>Schedule a convenient site visit before deciding.</p></div></div></div></section>
+
+<section id="contact"><div class="wrap"><div class="lead"><div><div class="eyebrow" style="color:#7c6030">Ready when you are</div><h2>Tell us what you're looking for.</h2><p>Submit your requirement and the backend will store the enquiry. In production, this can be connected to your CRM, WhatsApp or email.</p></div>
+<form class="form" id="leadForm"><input name="name" placeholder="Your name" required><input name="phone" placeholder="Mobile number" required><select name="market"><option>YEIDA</option><option>Greater Noida</option><option>Both</option></select><input name="budget" placeholder="Budget e.g. ₹1–3 Cr"><button class="btn primary" type="submit">Get Property Options</button><p id="formMsg" style="font-size:13px;color:#667085;margin:10px 0 0"></p></form></div></div></section>
+</main>
+
+<footer><div class="wrap foot"><div><div class="brand">NEXA<span>LAND</span> REALTY</div><small>YEIDA & Greater Noida property advisory.</small></div><small>© 2026 NexaLand Realty. Demo website.</small></div></footer>
+
+<div class="modal" id="modal"><div class="modalbox"><div class="close" onclick="closeModal()">×</div><div id="modalContent"></div></div></div>
+
+<script>
+const properties=[
+ {id:1,market:"YEIDA",title:"300 MT Premium Plot",sector:"Sector 20",size:"300 MT",facing:"North",feature:"Green Belt Facing",price:"₹4.00 Cr"},
+ {id:2,market:"YEIDA",title:"200 MT Corner Plot",sector:"Sector 18",size:"200 MT",facing:"South-East",feature:"Corner",price:"₹3.10 Cr"},
+ {id:3,market:"YEIDA",title:"120 MT Residential Plot",sector:"Sector 22D",size:"120 MT",facing:"East",feature:"Prime Location",price:"₹1.90 Cr"},
+ {id:4,market:"Greater Noida",title:"Premium Residential Plot",sector:"Alpha / Beta Area",size:"200 MT",facing:"North",feature:"Wide Road",price:"On Request"},
+ {id:5,market:"Greater Noida",title:"Green Belt Facing Plot",sector:"P3",size:"160 MT",facing:"East",feature:"Green Belt Facing",price:"On Request"},
+ {id:6,market:"Greater Noida",title:"Corner Investment Plot",sector:"Pari Chowk Zone",size:"120 MT",facing:"South-East",feature:"Corner",price:"On Request"}
+];
+let market="All";
+function setMarket(m){market=m;document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));const b=[...document.querySelectorAll(".filter")].find(x=>x.textContent.trim()===m);if(b)b.classList.add("active");render()}
+function render(){const g=document.getElementById("propertyGrid");const list=market==="All"?properties:properties.filter(p=>p.market===market);g.innerHTML=list.map(p=>`<article class="card"><div class="photo"><span class="badge">${p.market}</span></div><div class="card-body"><h3>${p.title}</h3><div class="meta">${p.sector} • ${p.size} • ${p.facing}</div><div class="price">${p.price}</div><div class="card-actions"><button class="mini" onclick="details(${p.id})">Details</button><a class="mini gold" target="_blank" href="https://wa.me/918006115730?text=${encodeURIComponent("Hi, I am interested in "+p.title+" in "+p.market+" "+p.sector+". Please share details.")}">WhatsApp</a></div></div></article>`).join("")}
+function details(id){const p=properties.find(x=>x.id===id);document.getElementById("modalContent").innerHTML=`<div class="eyebrow" style="color:#9a773d">${p.market}</div><h2>${p.title}</h2><p style="color:#667085">${p.sector} • ${p.feature}</p><div class="detail"><div><b>Plot Size</b>${p.size}</div><div><b>Facing</b>${p.facing}</div><div><b>Price</b>${p.price}</div><div><b>Status</b>Available*</div></div><a class="btn primary" style="width:100%" target="_blank" href="https://wa.me/918006115730?text=${encodeURIComponent("Please share complete details for "+p.title+" — "+p.sector)}>Ask on WhatsApp</a><p style="font-size:11px;color:#8b9290">*Demo inventory. Verify current availability, title and approvals before any transaction.</p>`;document.getElementById("modal").classList.add("show")}
+function closeModal(){document.getElementById("modal").classList.remove("show")}
+document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="modal")closeModal()});
+document.getElementById("leadForm").addEventListener("submit",async e=>{e.preventDefault();const msg=document.getElementById("formMsg");msg.textContent="Sending enquiry…";try{const r=await fetch("/api/leads",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.fromEntries(new FormData(e.target)))});const d=await r.json();msg.textContent=d.message||"Enquiry received.";e.target.reset()}catch(err){msg.textContent="Demo mode: connect the backend and this form will store enquiries."}});
+render();
+</script>
+</body>
+</html>
