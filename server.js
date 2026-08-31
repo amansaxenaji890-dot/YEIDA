@@ -6,7 +6,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 // =============================
-// DATA / LEADS
+// DATA
 // =============================
 
 const dataDir = path.join(__dirname, "data");
@@ -28,10 +28,10 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // =============================
-// FRONTEND
+// SERVE WEBSITE
 // =============================
 
-app.use(express.static(path.join(__dirname, "public")));
+app.use(express.static(__dirname));
 
 // =============================
 // HEALTH CHECK
@@ -45,7 +45,7 @@ app.get("/api/health", (req, res) => {
 });
 
 // =============================
-// LEAD FORM
+// LEADS
 // =============================
 
 app.post("/api/leads", (req, res) => {
@@ -63,16 +63,14 @@ app.post("/api/leads", (req, res) => {
       fs.readFileSync(leadsFile, "utf8")
     );
 
-    const lead = {
+    leads.push({
       id: Date.now(),
       name: String(name).trim(),
       phone: String(phone).trim(),
-      market: market ? String(market).trim() : "Both",
-      budget: budget ? String(budget).trim() : "",
+      market: market || "Both",
+      budget: budget || "",
       createdAt: new Date().toISOString()
-    };
-
-    leads.push(lead);
+    });
 
     fs.writeFileSync(
       leadsFile,
@@ -87,8 +85,7 @@ app.post("/api/leads", (req, res) => {
     });
 
   } catch (error) {
-
-    console.error("Lead error:", error);
+    console.error(error);
 
     res.status(500).json({
       ok: false,
@@ -102,7 +99,6 @@ app.post("/api/leads", (req, res) => {
 // =============================
 
 app.get("/api/properties", (req, res) => {
-
   res.json([
     {
       id: 1,
@@ -114,7 +110,6 @@ app.get("/api/properties", (req, res) => {
       feature: "Green Belt Facing",
       price: "₹4.00 Cr"
     },
-
     {
       id: 2,
       market: "YEIDA",
@@ -125,7 +120,6 @@ app.get("/api/properties", (req, res) => {
       feature: "Corner",
       price: "₹3.10 Cr"
     },
-
     {
       id: 3,
       market: "YEIDA",
@@ -136,7 +130,6 @@ app.get("/api/properties", (req, res) => {
       feature: "Prime Location",
       price: "₹1.90 Cr"
     },
-
     {
       id: 4,
       market: "Greater Noida",
@@ -148,41 +141,30 @@ app.get("/api/properties", (req, res) => {
       price: "On Request"
     }
   ]);
-
 });
 
 // =============================
 // FRONTEND FALLBACK
 // =============================
 
-// IMPORTANT:
-// Do NOT use app.get("*") with Express 5.
-
 app.use((req, res) => {
 
   if (req.path.startsWith("/api/")) {
-
     return res.status(404).json({
       ok: false,
       message: "API route not found"
     });
-
   }
 
   res.sendFile(
-    path.join(__dirname, "public", "index.html")
+    path.join(__dirname, "index.html")
   );
-
 });
 
 // =============================
-// START SERVER
+// START
 // =============================
 
 app.listen(PORT, "0.0.0.0", () => {
-
-  console.log(
-    `NexaLand Realty running on port ${PORT}`
-  );
-
+  console.log(`NexaLand Realty running on port ${PORT}`);
 });
